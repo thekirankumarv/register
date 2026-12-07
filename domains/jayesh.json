@@ -1,9 +1,11 @@
 {
-    "owner": {
-      "username": "jayeshsomala",
-      "email": "jayeshsomala@gmail.com"
-    },
-    "record": {
-        "CNAME": "hashnode.network"
-    }
+  "owner": {
+    "username": "kulkarniijayesh",
+    "email": "kulkarniijayesh@gmail.com"
+  },
+  "records": {
+    "A": [
+      "168.144.92.193"
+    ]
   }
+}

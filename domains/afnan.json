@@ -1,9 +1,10 @@
 {
   "owner": {
-    "username": "afnan007a",
-    "email": "mr.goblin007a@gmail.com"
+    "username": "Afnankazi"
   },
-  "record": {
-    "CNAME": "portfolio-cci.pages.dev"
+  "records": {
+    "A": [
+      "216.198.79.1"
+    ]
   }
 }

@@ -1,11 +1,9 @@
-
 {
   "owner": {
-    "username": "Inevitable-Design",
-    "email": "s.ekansh2712@gmail.com"
+    "username": "ekansh-bajpai",
+    "email": "ekansh.bajpai712@gmail.com"
   },
-  "record": {
-    "CNAME": "my-portfolio-production-301e.up.railway.app"
+  "records": {
+    "CNAME": "ekansh-bajpai.github.io"
   }
 }
-  

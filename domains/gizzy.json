@@ -1,12 +1,11 @@
-
-    {
-      "owner": {
-        "username": "NeroGizmoUwU",
-        "email": "minecraftcoolglibchannel@gmail.com"
-      },
-
-      "record": {
-        "CNAME": "nero-pi.duckdns.org"
-      }
-    }
-  
+{
+  "description": "gizzy.is-a.dev",
+  "owner": {
+    "username": "GizzyUwU",
+    "email": "nerop455@gmail.com",
+    "discord": "gizzy.uwu"
+  },
+  "records": {
+    "URL": "https://gizzy.gay"
+  }
+}

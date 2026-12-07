@@ -1,11 +1,11 @@
 {
-    "description": "",
-    "repo": "",
-    "owner": {
-        "username": "zeraAI",
-        "email": "parkzen68@gmail.com"
-    },
-    "record": {
-        "CNAME": "zeraai.github.io"
-    }
-} 
+  "owner": {
+    "username": "zen-geohub",
+    "email": "abidinzaenal556@gmail.com"
+  },
+  "records": {
+    "A": [
+      "216.198.79.1"
+    ]
+  }
+}
